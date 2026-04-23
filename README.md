@@ -105,6 +105,17 @@ My research focuses on understanding and opening up systems that are opaque or i
 
 **Hardware:** IBM Quantum · Extropic TSU · AMD · Intel · Qualcomm
 
+## On Building with AI
+
+Yes, I work with AI tools when I code. No, I don't think that's a weakness — and here's why.
+
+I know how to code. I also know that typing every line by hand isn't what makes something valuable. What matters is **knowing what to build, understanding why it works, and making sure it actually works.** I can read every line of my projects, explain the architecture, and debug the internals. The AI helps me move faster — it doesn't think for me.
+
+Consider this: the person with a crane builds more than the person with a hammer. But the person swinging the hammer still has to know where the foundation goes. I design the foundation. I understand the physics, the math, the architecture. The tool just helps me lay the bricks faster.
+
+The projects on this profile span chip design, quantum computing, LLM interpretability, and thermodynamic hardware. They work because I understand the problems deeply enough to direct the solution — not because an AI dreamed them up. The curiosity is mine. The questions are mine. The understanding is mine. The tool is just a tool.
+
+---
 ---
 
 ## About Me
